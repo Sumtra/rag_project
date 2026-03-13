@@ -1,0 +1,98 @@
+[
+  {
+    "question_id": "Q01",
+    "question_zh": "请解释什么是 RAG，并说明它为什么能减少大模型幻觉。",
+    "intent": "definition_and_value",
+    "expected_sources": [
+      "01_rag_for_llms_survey.pdf",
+      "02_rag_for_aigc_survey.pdf",
+      "03_rag_text_generation_survey.pdf"
+    ]
+  },
+  {
+    "question_id": "Q02",
+    "question_zh": "从开放域问答到大模型应用，RAG 的关键演进路径是什么？",
+    "intent": "historical_evolution",
+    "expected_sources": [
+      "01_rag_for_llms_survey.pdf",
+      "02_rag_for_aigc_survey.pdf",
+      "03_rag_text_generation_survey.pdf"
+    ]
+  },
+  {
+    "question_id": "Q03",
+    "question_zh": "DPR 在开放域问答中的核心思想是什么？它如何进行检索表示学习？",
+    "intent": "dpr_core_method",
+    "expected_sources": [
+      "04_dense_passage_retrieval_emnlp2020.pdf"
+    ]
+  },
+  {
+    "question_id": "Q04",
+    "question_zh": "DPR 相比传统稀疏检索方法的优势与潜在局限分别是什么？",
+    "intent": "dpr_tradeoff",
+    "expected_sources": [
+      "04_dense_passage_retrieval_emnlp2020.pdf",
+      "06_dynamic_alpha_hybrid_retrieval.pdf"
+    ]
+  },
+  {
+    "question_id": "Q05",
+    "question_zh": "RAG-HA T 的 hallucination-aware 调优流程包含哪些关键步骤？",
+    "intent": "hallucination_aware_pipeline",
+    "expected_sources": [
+      "05_rag_hallucination_aware_tuning.pdf"
+    ]
+  },
+  {
+    "question_id": "Q06",
+    "question_zh": "混合检索里的动态 alpha 是什么，为什么动态策略可能优于固定权重？",
+    "intent": "hybrid_retrieval_dynamic_alpha",
+    "expected_sources": [
+      "06_dynamic_alpha_hybrid_retrieval.pdf"
+    ]
+  },
+  {
+    "question_id": "Q07",
+    "question_zh": "两阶段检索与 reranking 在 RAG 架构中的作用是什么？",
+    "intent": "reranking_role",
+    "expected_sources": [
+      "02_rag_for_aigc_survey.pdf",
+      "06_dynamic_alpha_hybrid_retrieval.pdf"
+    ]
+  },
+  {
+    "question_id": "Q08",
+    "question_zh": "知识图谱或结构化知识如何与 RAG 结合以提升答案可靠性？",
+    "intent": "structured_knowledge_integration",
+    "expected_sources": [
+      "01_rag_for_llms_survey.pdf",
+      "02_rag_for_aigc_survey.pdf"
+    ]
+  },
+  {
+    "question_id": "Q09",
+    "question_zh": "评估一个 RAG 系统时，应该关注哪些检索与回答层面的指标？",
+    "intent": "evaluation_metrics",
+    "expected_sources": [
+      "02_rag_for_aigc_survey.pdf",
+      "03_rag_text_generation_survey.pdf",
+      "05_rag_hallucination_aware_tuning.pdf",
+      "12_ragas_automated_evaluation_of_rag_arxiv2309.15217v2.pdf",
+      "13_ares_automated_evaluation_framework_for_rag_arxiv2311.09476v2.pdf",
+      "14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+      "16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf"
+    ]
+  },
+  {
+    "question_id": "Q10",
+    "question_zh": "如果做企业级 RAG 落地，从数据、检索、生成到防幻觉机制应如何设计流程？",
+    "intent": "production_design",
+    "expected_sources": [
+      "01_rag_for_llms_survey.pdf",
+      "02_rag_for_aigc_survey.pdf",
+      "05_rag_hallucination_aware_tuning.pdf",
+      "06_dynamic_alpha_hybrid_retrieval.pdf"
+    ]
+  }
+]

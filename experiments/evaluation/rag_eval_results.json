@@ -1,0 +1,805 @@
+﻿{
+  "summary": {
+    "generated_at": "2026-03-13T16:03:04",
+    "question_count": 10,
+    "top_k": 5,
+    "candidate_top_k": 8,
+    "retrieval_mode": "two_stage_blend",
+    "rerank_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "blend_scores": true,
+    "blend_alpha": 0.7,
+    "rerank_applied_questions": 10,
+    "rerank_fallback_questions": 0,
+    "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "hit_at_1": 0.8,
+    "hit_at_3": 1.0,
+    "hit_at_5": 1.0,
+    "mrr_at_5": 0.8833333333333332,
+    "avg_answer_chars": 431.2,
+    "answer_note_count": 0,
+    "answer_fallback_count": 0,
+    "answer_noisy_count": 0,
+    "index_file": "E:\\project-weekly\\rag_project\\vector_store\\faiss\\index.faiss",
+    "metadata_file": "E:\\project-weekly\\rag_project\\vector_store\\faiss\\metadata.jsonl",
+    "questions_file": "E:\\project-weekly\\rag_project\\experiments\\evaluation\\evaluation_questions_zh.json"
+  },
+  "results": [
+    {
+      "question_id": "Q01",
+      "intent": "definition_and_value",
+      "question_zh": "璇疯В閲婁粈涔堟槸 RAG锛屽苟璇存槑瀹冧负浠€涔堣兘鍑忓皯澶фā鍨嬪够瑙夈€?,
+      "query_for_retrieval": "Please explain what RAG is and why it reduces big model hallucinations.",
+      "query_translation_note": "zh_query_translated_to_en",
+      "retrieval_stage": "two_stage_blend",
+      "candidate_top_k": 8,
+      "expected_sources": [
+        "01_rag_for_llms_survey.pdf",
+        "02_rag_for_aigc_survey.pdf",
+        "03_rag_text_generation_survey.pdf"
+      ],
+      "rank_first_expected": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "chinese_answer": "閽堝闂鈥滆瑙ｉ噴浠€涔堟槸 RAG锛屽苟璇存槑瀹冧负浠€涔堣兘鍑忓皯澶фā鍨嬪够瑙夈€傗€濓紝鍩轰簬妫€绱㈣瘉鎹彲寰楀埌浠ヤ笅瑕佺偣锛歕n1. 姝ゅ,鎶ュ憡杩樹粙缁嶄簡101涓湪RAG鐮旂┒涓娇鐢ㄧ殑璇勪环鏂规硶銆侀珮浜殑褰撳墠鎸戞垬浠ュ強寤鸿鏈潵鐮旂┒鐨勬湡璐ф柟鍚?RAG妗嗘灦105銆?锛堟潵婧愶細03_rag_text_generation_survey.pdf p2 para1锛塡n2. 姝ゅ,瀹冧滑杩樹娇鎴戜滑鐨勪骇鍝佺鐞嗕汉鍛樿兘澶熸湁淇″績鍦拌鍒掓洿鍏堣繘鐨凴AG搴旂敤绋嬪簭,鍑忓皯涓庡够瑙夌浉鍏崇殑娼滃湪娉曞緥鍜屽０瑾夐闄┿€?锛堟潵婧愶細05_rag_hallucination_aware_tuning.pdf p7 para1锛塡n3. 鈥?鎴戜滑璁ㄨRAG鐨勫眬闄愭€у拰鏈夊笇鏈涚殑鐮旂┒鏂瑰悜,璇存槑鍏舵綔鍦ㄧ殑鏈潵鍙戝睍銆?锛堟潵婧愶細02_rag_for_aigc_survey.pdf p2 para1锛塡n濡傞渶鏍稿锛岃浠ヨ嫳鏂囧師鏂囪瘉鎹墖娈典负鍑嗐€?,
+      "answer_note": "",
+      "rerank_note": "",
+      "top_hits": [
+        {
+          "rank": 1,
+          "score": 0.9345986616668838,
+          "vector_score": 0.655855119228363,
+          "rerank_score": -1.505811333656311,
+          "source_name": "03_rag_text_generation_survey.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\03_rag_text_generation_survey.pdf",
+          "page": 2,
+          "paragraph": 1,
+          "text": ".098 It provides a detailed analysis of RAG鈥檚 core tech-099 nologies, examining their strengths in addressing100 retrieval and generation. Additionally, it introduces101 the evaluation methods used in RAG research, high-102 lighting current challenges and suggesting promis-103 ing directions for future studies.104 2 RAG Framework105 The hallucinations are largely attributed to LLMs鈥?06 inability to access up-to-date information"
+        },
+        {
+          "rank": 2,
+          "score": 0.8822332691355705,
+          "vector_score": 0.6458448767662048,
+          "rerank_score": 0.09869065880775452,
+          "source_name": "05_rag_hallucination_aware_tuning.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\05_rag_hallucination_aware_tuning.pdf",
+          "page": 7,
+          "paragraph": 1,
+          "text": ". Additionally, they enable our product man- agers to plan more advanced RAG applications with confidence, mitigating potential legal and rep- utational risks associated with hallucinations. 8 Conclusion In this work, we introduce a hallucination-aware tuning pipeline RAG-HAT, which contains three parts: detection, rewriting and mitigation. The de- tection component identifies hallucinations with human-readable interpretations"
+        },
+        {
+          "rank": 3,
+          "score": 0.7671247928824512,
+          "vector_score": 0.6569455862045288,
+          "rerank_score": -6.8422417640686035,
+          "source_name": "02_rag_for_aigc_survey.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\02_rag_for_aigc_survey.pdf",
+          "page": 2,
+          "paragraph": 1,
+          "text": ". 鈥?We discuss the limitations and promising research di- rections of RAG, shedding light on its potential future development. C. Related Work As the field of RAG advances, several surveys have emerged; yet they address only specific facets of the area. In"
+        },
+        {
+          "rank": 4,
+          "score": 0.7639087808045393,
+          "vector_score": 0.6527307033538818,
+          "rerank_score": -5.6053361892700195,
+          "source_name": "12_ragas_automated_evaluation_of_rag_arxiv2309.15217v2.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\12_ragas_automated_evaluation_of_rag_arxiv2309.15217v2.pdf",
+          "page": 2,
+          "paragraph": 1,
+          "text": ". When building a RAG system,"
+        },
+        {
+          "rank": 5,
+          "score": 0.24243484389301967,
+          "vector_score": 0.6027117967605591,
+          "rerank_score": -5.331916332244873,
+          "source_name": "02_rag_for_aigc_survey.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\02_rag_for_aigc_survey.pdf",
+          "page": 17,
+          "paragraph": 1,
+          "text": ". Then, we reviewed the enhancements that further improve the effective- ness of RAG, including the enhancements on each component or the entire pipeline. To facilitate researchers across diverse domains, we showcased practical applications of RAG in a range of modalities and tasks. Finally, we also presented existing benchmarks for RAG, discussed current limitations of RAG, and shed light on promising future directions. REFERENCES [1] T. B. Brown, B. Mann et al"
+        }
+      ]
+    },
+    {
+      "question_id": "Q02",
+      "intent": "historical_evolution",
+      "question_zh": "浠庡紑鏀惧煙闂瓟鍒板ぇ妯″瀷搴旂敤锛孯AG 鐨勫叧閿紨杩涜矾寰勬槸浠€涔堬紵",
+      "query_for_retrieval": "From open domain question and answer to large model applications, what is the key evolutionary path for RAG?",
+      "query_translation_note": "zh_query_translated_to_en",
+      "retrieval_stage": "two_stage_blend",
+      "candidate_top_k": 8,
+      "expected_sources": [
+        "01_rag_for_llms_survey.pdf",
+        "02_rag_for_aigc_survey.pdf",
+        "03_rag_text_generation_survey.pdf"
+      ],
+      "rank_first_expected": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "chinese_answer": "閽堝闂鈥滀粠寮€鏀惧煙闂瓟鍒板ぇ妯″瀷搴旂敤锛孯AG 鐨勫叧閿紨杩涜矾寰勬槸浠€涔堬紵鈥濓紝鍩轰簬妫€绱㈣瘉鎹彲寰楀埌浠ヤ笅瑕佺偣锛歕n1. 鑷偅浠ュ悗,LLM鐨勫嚭鐜板紩鍙戜簡RAG鏂规硶鐨勫姞閫熷彂灞?鍑虹幇浜嗚澶氳皟鏌ユ枃浠舵潵璁板綍杩欎竴鏃ョ泭鎵╁ぇ鐨勭爺绌堕鍩焄1,9,19,20,46] 锛堟潵婧愶細16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf p3 para1锛塡n2. 鍦ㄦ湰鑺備腑,鎴戜滑姒傝堪浜嗕竴鑸殑RAG缁撴瀯,骞舵帰璁ㄤ簡褰撲粖浠AG涓哄熀纭€鐨凙IGC鐨勫彂鐢垫満鍜屾绱㈠櫒銆?锛堟潵婧愶細02_rag_for_aigc_survey.pdf p3 para1锛塡n3. 闄勫綍090 A璁ㄨ浜哛AG闄勫綍B鍜孋鐨勮瘎浠锋妧鏈?鍒嗗埆鎻愪緵浜嗘墍瀹℃煡鐨?92椤圭爺绌朵互鍙婁娇鐢ㄧ殑妫€绱㈠櫒鍜屽彂鐢垫満鐨勬瑕併€?锛堟潵婧愶細03_rag_text_generation_survey.pdf p2 para1锛塡n濡傞渶鏍稿锛岃浠ヨ嫳鏂囧師鏂囪瘉鎹墖娈典负鍑嗐€?,
+      "answer_note": "",
+      "rerank_note": "",
+      "top_hits": [
+        {
+          "rank": 1,
+          "score": 1.0,
+          "vector_score": 0.6649115085601807,
+          "rerank_score": -1.071048617362976,
+          "source_name": "16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf",
+          "page": 3,
+          "paragraph": 1,
+          "text": ". 2.3 Related Surveys Li et al. [23] summerrized and formalized the key definitions of RAG while providing a synthesis of early-stage method- ologies and practical applications. Expanding the scope be- yond NLP, Zhao et al. [45] traced the developmental trajec- tory of multimodal RAG across the broader AIGC landscape. The emergence of LLM has since triggered an accelerated development of RAG methods, with numerous survey papers emerging to document this growing research domain [1,9,19, 20, 46]"
+        },
+        {
+          "rank": 2,
+          "score": 0.6350367900927458,
+          "vector_score": 0.6618525981903076,
+          "rerank_score": -5.49127197265625,
+          "source_name": "02_rag_for_aigc_survey.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\02_rag_for_aigc_survey.pdf",
+          "page": 3,
+          "paragraph": 1,
+          "text": ". Section V investigates the benchmark frameworks for RAG. Section VI discusses current limitations of RAG and potential future directions. Finally, Section VII concludes this paper. II. PRELIMINARY In this section, we provide an overview of the general RAG architecture and explore the generators and the retrievers in today鈥檚 RAG-based AIGC. A. Overview As shown in Fig"
+        },
+        {
+          "rank": 3,
+          "score": 0.45080752805622337,
+          "vector_score": 0.654384970664978,
+          "rerank_score": -5.558188438415527,
+          "source_name": "14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+          "page": 13,
+          "paragraph": 1,
+          "text": ". By identify- ing gaps in current methodologies and suggesting future research directions, we aim to contribute to more effective, and user-aligned benchmarks of RAG systems."
+        },
+        {
+          "rank": 4,
+          "score": 0.31332238427107745,
+          "vector_score": 0.6488533616065979,
+          "rerank_score": -5.623206615447998,
+          "source_name": "03_rag_text_generation_survey.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\03_rag_text_generation_survey.pdf",
+          "page": 2,
+          "paragraph": 1,
+          "text": ". Appendix090 A discusses the evaluation techniques for RAG.091 Appendices B and C provide summaries of the092 studies reviewed and the retrievers and generators093 employed, respectively.094 The contributions of this paper are threefold:095 This paper offers a comprehensive framework for096 understanding the RAG domain, identifying areas097 for improvement and challenges for future research"
+        },
+        {
+          "rank": 5,
+          "score": 0.30995592388840276,
+          "vector_score": 0.6418707370758057,
+          "rerank_score": -3.12294864654541,
+          "source_name": "01_rag_for_llms_survey.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\01_rag_for_llms_survey.pdf",
+          "page": 4,
+          "paragraph": 1,
+          "text": ". 鈥?RAG is more scalable. It can handle large-scale datasets without the need to update all parameters and create training sets, making it more economically efficient. 鈥?Lastly, results produced by RAG are more trustworthy. RAG selects deterministic results from the latest data, while fine-tuned models may exhibit hallucinations and inaccuracies when dealing with dynamic data, lacking transparency and credibility. 3 RAG Framework The research paradigm of RAG is constantly evolving"
+        }
+      ]
+    },
+    {
+      "question_id": "Q03",
+      "intent": "dpr_core_method",
+      "question_zh": "DPR 鍦ㄥ紑鏀惧煙闂瓟涓殑鏍稿績鎬濇兂鏄粈涔堬紵瀹冨浣曡繘琛屾绱㈣〃绀哄涔狅紵",
+      "query_for_retrieval": "What is the core idea of the DPR in the Open Area Questions and Answers? How does it search and learn?",
+      "query_translation_note": "zh_query_translated_to_en",
+      "retrieval_stage": "two_stage_blend",
+      "candidate_top_k": 8,
+      "expected_sources": [
+        "04_dense_passage_retrieval_emnlp2020.pdf"
+      ],
+      "rank_first_expected": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "chinese_answer": "閽堝闂鈥淒PR 鍦ㄥ紑鏀惧煙闂瓟涓殑鏍稿績鎬濇兂鏄粈涔堬紵瀹冨浣曡繘琛屾绱㈣〃绀哄涔狅紵鈥濓紝鍩轰簬妫€绱㈣瘉鎹彲寰楀埌浠ヤ笅瑕佺偣锛歕n1. 铏界劧杩欎袱绉嶆柟娉曢兘鍖呮嫭棰濆鐨勫煿璁墠浠诲姟鍜屾槀璐电殑绔埌绔煿璁埗搴?浣嗙Щ姘戝拰闅炬皯閮ㄨ娉曞湪NQ鍜孴riviaQA涓ゆ柟闈㈤兘浼樹簬杩欎簺鏂规硶,鍙槸渚ч噸浜庡涔犱竴涓己澶х殑閫氶亾澶嶄範... 锛堟潵婧愶細04_dense_passage_retrieval_emnlp2020.pdf p8 para1锛塡n2. 8 鍦ㄨ繖椤瑰伐浣滀腑,鎴戜滑璇佹槑,瀵嗛泦鐨勬绱㈣兘澶熻秴杩囧苟鏈夊彲鑳藉彇浠ｅ紑鏀惧煙闂鍥炵瓟涓紶缁熺殑绋€灏戞绱㈤儴鍒嗐€?锛堟潵婧愶細04_dense_passage_retrieval_emnlp2020.pdf p9 para1锛塡n3. 鐢变簬鏌愪簺璐ㄩ噺璇勪及鏁版嵁闆嗗彧鍖呭惈闂瓟瀵瑰,鍥犳鏈夎叮鐨勬槸,鍦ㄤ娇鐢ㄥ惈鏈夌瓟妗堢殑娈佃惤浣滀负姝ｆ暟(鍗抽仴杩滅殑鐩戠潱鐜)鏃?鐪嬪埌鏄惁鏈変俊鍙?.. 锛堟潵婧愶細04_dense_passage_retrieval_emnlp2020.pdf p12 para1锛塡n濡傞渶鏍稿锛岃浠ヨ嫳鏂囧師鏂囪瘉鎹墖娈典负鍑嗐€?,
+      "answer_note": "",
+      "rerank_note": "",
+      "top_hits": [
+        {
+          "rank": 1,
+          "score": 1.0,
+          "vector_score": 0.6069901585578918,
+          "rerank_score": 0.03603456914424896,
+          "source_name": "04_dense_passage_retrieval_emnlp2020.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\04_dense_passage_retrieval_emnlp2020.pdf",
+          "page": 8,
+          "paragraph": 1,
+          "text": "., 2019) and also the concurrently developed approach, REALM (Guu et al., 2020). While both methods include addi- tional pretraining tasks and employ an expensive end-to-end training regime, DPR manages to out- perform them on both NQ and TriviaQA, simply by focusing on learning a strong passage retrieval model using pairs of questions and answers. The additional pretraining tasks are likely more useful only when the target training sets are small"
+        },
+        {
+          "rank": 2,
+          "score": 0.4058926208536992,
+          "vector_score": 0.4718281626701355,
+          "rerank_score": -0.7239479422569275,
+          "source_name": "04_dense_passage_retrieval_emnlp2020.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\04_dense_passage_retrieval_emnlp2020.pdf",
+          "page": 9,
+          "paragraph": 1,
+          "text": "., 2020b) have also shown that DPR can be combined with generation models such as BART (Lewis et al., 2020a) and T5 (Raf- fel et al., 2019), achieving good performance on open-domain QA and other knowledge-intensive tasks. 8 Conclusion In this work, we demonstrated that dense retrieval can outperform and potentially replace the tradi- tional sparse retrieval component in open-domain question answering"
+        },
+        {
+          "rank": 3,
+          "score": 0.3286220518024091,
+          "vector_score": 0.46608370542526245,
+          "rerank_score": -2.3675549030303955,
+          "source_name": "04_dense_passage_retrieval_emnlp2020.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\04_dense_passage_retrieval_emnlp2020.pdf",
+          "page": 6,
+          "paragraph": 1,
+          "text": ". In other words, can it still generalize well when directly applied to a different dataset without additional 铿乶e-tuning? To test the cross-dataset generalization, we train DPR on Natural Questions only and test it directly on the smaller WebQuestions and CuratedTREC datasets. We 铿乶d that DPR generalizes well, with 3-5 points loss from the best performing 铿乶e-tuned model in top-20 retrieval accuracy (69.9/86.3 vs. 75.0/89"
+        },
+        {
+          "rank": 4,
+          "score": 0.2534577981254745,
+          "vector_score": 0.4427525997161865,
+          "rerank_score": -1.6504108905792236,
+          "source_name": "04_dense_passage_retrieval_emnlp2020.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\04_dense_passage_retrieval_emnlp2020.pdf",
+          "page": 12,
+          "paragraph": 1,
+          "text": "6780 A Distant Supervision When training our 铿乶al DPR model using Natural Questions, we use the passages in our collection that best match the gold context as the positive passages. As some QA datasets contain only the question and answer pairs, it is thus interesting to see when using the passages that contain the answers as positives (i.e., the distant supervision setting), whether there is a signi铿乧ant performance degradation"
+        },
+        {
+          "rank": 5,
+          "score": 0.22816667284828485,
+          "vector_score": 0.44087687134742737,
+          "rerank_score": -2.1889564990997314,
+          "source_name": "04_dense_passage_retrieval_emnlp2020.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\04_dense_passage_retrieval_emnlp2020.pdf",
+          "page": 5,
+          "paragraph": 1,
+          "text": ". See text for more details. traditional retrieval methods, the effects of different training schemes and the run-time ef铿乧iency. The DPR model used in our main experiments is trained using the in-batch negative setting (Sec- tion 3.2) with a batch size of128 and one additional BM25 negative passage per question"
+        }
+      ]
+    },
+    {
+      "question_id": "Q04",
+      "intent": "dpr_tradeoff",
+      "question_zh": "DPR 鐩告瘮浼犵粺绋€鐤忔绱㈡柟娉曠殑浼樺娍涓庢綔鍦ㄥ眬闄愬垎鍒槸浠€涔堬紵",
+      "query_for_retrieval": "What are the advantages and potential limitations of the DPR in relation to traditional methods of rare retrieval?",
+      "query_translation_note": "zh_query_translated_to_en",
+      "retrieval_stage": "two_stage_blend",
+      "candidate_top_k": 8,
+      "expected_sources": [
+        "04_dense_passage_retrieval_emnlp2020.pdf",
+        "06_dynamic_alpha_hybrid_retrieval.pdf"
+      ],
+      "rank_first_expected": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "chinese_answer": "閽堝闂鈥淒PR 鐩告瘮浼犵粺绋€鐤忔绱㈡柟娉曠殑浼樺娍涓庢綔鍦ㄥ眬闄愬垎鍒槸浠€涔堬紵鈥濓紝鍩轰簬妫€绱㈣瘉鎹彲寰楀埌浠ヤ笅瑕佺偣锛歕n1. 鎴戜滑涓昏瀹為獙涓娇鐢ㄧ殑DPR 妯″瀷鏄娇鐢ㄦ瘡闂鎵规128涓垎鎵逛綋绉拰鍙﹀1涓狟M25璐熻緭鍑虹殑鎵规璐熻礋鐜(绗?.2鑺?鏉ュ煿璁垜浠富瑕佸疄楠屼腑浣跨敤鐨凞PR 妯″瀷鐨勫煿璁?锛堟潵婧愶細04_dense_passage_retrieval_emnlp2020.pdf p5 para1锛塡n2. 铏界劧杩欎袱绉嶆柟娉曢兘鍖呮嫭棰濆鐨勫煿璁墠浠诲姟鍜屾槀璐电殑绔埌绔煿璁埗搴?浣嗙Щ姘戝拰闅炬皯閮ㄨ娉曞湪NQ鍜孴riviaQA涓ゆ柟闈㈤兘浼樹簬杩欎簺鏂规硶,鍙槸渚ч噸浜庡涔犱竴涓己澶х殑閫氶亾澶嶄範... 锛堟潵婧愶細04_dense_passage_retrieval_emnlp2020.pdf p8 para1锛塡n3. 绗簩涓棶棰樻槸涓€涓瑕侀棶棰?鏄綆鍥炲洖璋?褰撳苟闈炴墍鏈夌浉鍏冲尯鍧楅兘妫€绱㈠嚭鏉ユ椂,灏变細浜х敓鍥炶皟,浠庤€岄樆姝LM鑾峰緱瓒冲鐨勮儗鏅儏鍐垫潵缁煎悎绛斿 锛堟潵婧愶細01_rag_for_llms_survey.pdf p6 para1锛塡n濡傞渶鏍稿锛岃浠ヨ嫳鏂囧師鏂囪瘉鎹墖娈典负鍑嗐€?,
+      "answer_note": "",
+      "rerank_note": "",
+      "top_hits": [
+        {
+          "rank": 1,
+          "score": 1.0,
+          "vector_score": 0.6573120951652527,
+          "rerank_score": 2.8851475715637207,
+          "source_name": "04_dense_passage_retrieval_emnlp2020.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\04_dense_passage_retrieval_emnlp2020.pdf",
+          "page": 5,
+          "paragraph": 1,
+          "text": ". See text for more details. traditional retrieval methods, the effects of different training schemes and the run-time ef铿乧iency. The DPR model used in our main experiments is trained using the in-batch negative setting (Sec- tion 3.2) with a batch size of128 and one additional BM25 negative passage per question"
+        },
+        {
+          "rank": 2,
+          "score": 0.4616774979601352,
+          "vector_score": 0.5978739261627197,
+          "rerank_score": -0.26709121465682983,
+          "source_name": "04_dense_passage_retrieval_emnlp2020.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\04_dense_passage_retrieval_emnlp2020.pdf",
+          "page": 8,
+          "paragraph": 1,
+          "text": "., 2019) and also the concurrently developed approach, REALM (Guu et al., 2020). While both methods include addi- tional pretraining tasks and employ an expensive end-to-end training regime, DPR manages to out- perform them on both NQ and TriviaQA, simply by focusing on learning a strong passage retrieval model using pairs of questions and answers. The additional pretraining tasks are likely more useful only when the target training sets are small"
+        },
+        {
+          "rank": 3,
+          "score": 0.23359987276023103,
+          "vector_score": 0.5729286670684814,
+          "rerank_score": -1.6401981115341187,
+          "source_name": "04_dense_passage_retrieval_emnlp2020.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\04_dense_passage_retrieval_emnlp2020.pdf",
+          "page": 9,
+          "paragraph": 1,
+          "text": ". For instance, extending the idea of leveraging hard negatives, Xiong et al. (2020a) use the retrieval model trained in the pre- vious iteration to discover new negatives and con- struct a different set of examples in each training iteration. Starting from our trained DPR model, they show that the retrieval performance can be further improved. Recent work (Izacard and Grave, 2020; Lewis et al., 2020b) have also shown that DPR can be combined with generation models such as BART (Lewis et al"
+        },
+        {
+          "rank": 4,
+          "score": 0.23197452810414187,
+          "vector_score": 0.5882965326309204,
+          "rerank_score": -4.107105255126953,
+          "source_name": "01_rag_for_llms_survey.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\01_rag_for_llms_survey.pdf",
+          "page": 6,
+          "paragraph": 1,
+          "text": ". Regarding retrieval quality, the issues are multifaceted. The primary concern is low precision, where not all blocks within the retrieval set correlate with the query, leading to potential hallucination and mid-air drop issues. A secondary issue is low recall, which arises when not all relevant blocks are retrieved, thereby preventing the LLM from obtaining suf- ficient context to synthesize an answer"
+        },
+        {
+          "rank": 5,
+          "score": 0.16181229452797374,
+          "vector_score": 0.5618122816085815,
+          "rerank_score": -1.5563466548919678,
+          "source_name": "04_dense_passage_retrieval_emnlp2020.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\04_dense_passage_retrieval_emnlp2020.pdf",
+          "page": 8,
+          "paragraph": 1,
+          "text": ". Conversely, on smaller datasets like WQ and TREC, the multi- dataset setting has a clear advantage. Overall, our DPR-based models outperform the previous state- of-the-art results on four out of the 铿乿e datasets, with 1% to 12% absolute differences in exact match accuracy. It is interesting to contrast our results to those of ORQA (Lee et al., 2019) and also the concurrently developed approach, REALM (Guu et al., 2020)"
+        }
+      ]
+    },
+    {
+      "question_id": "Q05",
+      "intent": "hallucination_aware_pipeline",
+      "question_zh": "RAG-HA T 鐨?hallucination-aware 璋冧紭娴佺▼鍖呭惈鍝簺鍏抽敭姝ラ锛?,
+      "query_for_retrieval": "What are the key steps in the RAG-HAT alignment process?",
+      "query_translation_note": "zh_query_translated_to_en",
+      "retrieval_stage": "two_stage_blend",
+      "candidate_top_k": 8,
+      "expected_sources": [
+        "05_rag_hallucination_aware_tuning.pdf"
+      ],
+      "rank_first_expected": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "chinese_answer": "閽堝闂鈥淩AG-HA T 鐨?hallucination-aware 璋冧紭娴佺▼鍖呭惈鍝簺鍏抽敭姝ラ锛熲€濓紝鍩轰簬妫€绱㈣瘉鎹彲寰楀埌浠ヤ笅瑕佺偣锛歕n1. 杩欑瀵嗗垏閰嶅悎绐佸嚭浜嗘垜浠嚜鍔ㄥ緱鍑虹殑鎸囨爣鐨勫彲闈犳€у拰RAG-HAT鐨勬晥鍔?锛堟潵婧愶細05_rag_hallucination_aware_tuning.pdf p5 para1锛塡n2. 鍦ㄦ帹璁烘楠や腑,LLMs瀵逛績鍔ㄧ殑鎶曞叆杩涜瑙ｉ噴,浠ュ緱鍑轰笌鏌ヨ鎰忓浘涓€鑷寸殑鍑嗙‘鍜屾繁鍏ョ殑绛斿,骞剁患鍚堟墍鎻愬彇鐨勪俊鎭痆359],鑰屼笉浣滆繘涓€姝ョ殑寰皟,渚嬪. 锛堟潵婧愶細14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf p2 para1锛塡n3. 閫氳繃鏌ユ槑鐩墠鏂规硶鐨勫樊璺濆拰鎻愬嚭浠婂悗鐨勭爺绌舵柟鍚?鎴戜滑鐨勭洰鏍囨槸淇冭繘鎻愰珮RAG绯荤粺鍩哄噯鐨勬晥鑳藉拰鐢ㄦ埛涓€鑷淬€?锛堟潵婧愶細14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf p13 para1锛塡n濡傞渶鏍稿锛岃浠ヨ嫳鏂囧師鏂囪瘉鎹墖娈典负鍑嗐€?,
+      "answer_note": "",
+      "rerank_note": "",
+      "top_hits": [
+        {
+          "rank": 1,
+          "score": 1.0,
+          "vector_score": 0.5414968729019165,
+          "rerank_score": 0.9623465538024902,
+          "source_name": "05_rag_hallucination_aware_tuning.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\05_rag_hallucination_aware_tuning.pdf",
+          "page": 5,
+          "paragraph": 1,
+          "text": ". However, as demonstrated in Table 3, the results of our human annotations on the RAGTruth test set closely align with the met- rics from automatic methods. This close alignment underscores the reliability of our automatically de- rived metrics and the effectiveness of RAG-HAT"
+        },
+        {
+          "rank": 2,
+          "score": 0.8839637899717705,
+          "vector_score": 0.5373079776763916,
+          "rerank_score": -0.20764490962028503,
+          "source_name": "14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+          "page": 2,
+          "paragraph": 1,
+          "text": ". In the inferencing step, LLMs inter- pret the prompted input to generate accurate and in-depth responses that align with the query鈥檚 intent and integrate the extracted information [35,9] without further finetuning, such as fully finetuning [16,1,67,68] or LoRA [21]. Appendix A details the complete RAG structure. Figure 1 illustrates the structure of the RAG systems as mentioned. Fig"
+        },
+        {
+          "rank": 3,
+          "score": 0.7835781851088761,
+          "vector_score": 0.5330305099487305,
+          "rerank_score": -0.9602787494659424,
+          "source_name": "14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+          "page": 13,
+          "paragraph": 1,
+          "text": ". By identify- ing gaps in current methodologies and suggesting future research directions, we aim to contribute to more effective, and user-aligned benchmarks of RAG systems."
+        },
+        {
+          "rank": 4,
+          "score": 0.2834910557251187,
+          "vector_score": 0.5135588645935059,
+          "rerank_score": -5.439289093017578,
+          "source_name": "16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf",
+          "page": 2,
+          "paragraph": 1,
+          "text": ". Through this multi-dimensional approach, we aim to provide researchers and practitioners with a comprehensive toolkit for evaluating and improving RAG systems. The remainder of this paper is organized as follows: Sec- tion 2 offers a concise review of the existing LLM-based RAG system to provide the reader with relevant background knowl- edge. Our comprehensive evaluation is divided into two dis- tinct sections: Internal Evaluation (Section 3) and External Evaluation (Section 4)"
+        },
+        {
+          "rank": 5,
+          "score": 0.2803725869725961,
+          "vector_score": 0.5048341751098633,
+          "rerank_score": -2.050532817840576,
+          "source_name": "01_rag_for_llms_survey.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\01_rag_for_llms_survey.pdf",
+          "page": 20,
+          "paragraph": 1,
+          "text": ". Lastly, the engineering practice of RAG is a significant area of interest. The ease of implementation and align- ment with corporate engineering needs have contributed to RAG鈥檚 rise"
+        }
+      ]
+    },
+    {
+      "question_id": "Q06",
+      "intent": "hybrid_retrieval_dynamic_alpha",
+      "question_zh": "娣峰悎妫€绱㈤噷鐨勫姩鎬?alpha 鏄粈涔堬紝涓轰粈涔堝姩鎬佺瓥鐣ュ彲鑳戒紭浜庡浐瀹氭潈閲嶏紵",
+      "query_for_retrieval": "What's the dynamic alpha in the hybrid search, and why is the dynamic strategy superior to the fixed weight?",
+      "query_translation_note": "zh_query_translated_to_en",
+      "retrieval_stage": "two_stage_blend",
+      "candidate_top_k": 8,
+      "expected_sources": [
+        "06_dynamic_alpha_hybrid_retrieval.pdf"
+      ],
+      "rank_first_expected": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "chinese_answer": "閽堝闂鈥滄贩鍚堟绱㈤噷鐨勫姩鎬?alpha 鏄粈涔堬紝涓轰粈涔堝姩鎬佺瓥鐣ュ彲鑳戒紭浜庡浐瀹氭潈閲嶏紵鈥濓紝鍩轰簬妫€绱㈣瘉鎹彲寰楀埌浠ヤ笅瑕佺偣锛歕n1. 杩欎簺璋冩煡缁撴灉璇佸疄,鎴戜滑鐨勫姩鎬侀樋灏旀硶璋冭瘯鏂规硶瀵瑰鏉傜殑鏌ヨ鐗瑰埆鏈夌敤,鍥犱负涓嶅悓鐨勬绱㈡柟娉曠殑鏁堝姏涓嶅悓,鎭版伆鏄櫤鑳介噸閲忕殑鍋囪銆?锛堟潵婧愶細06_dynamic_alpha_hybrid_retrieval.pdf p8 para1锛塡n2. 涓轰簡绋冲畾鍜屾墽琛岀殑涓€鑷存€?鏈€鍚庣殑伪(q)鍊煎洓鑸嶄簲鍏ュ埌灏忔暟鐐瑰悗涓€浣?鐒跺悗鎵嶇敤浜庢贩鍚堣瘎鍒嗗姛鑳姐€?锛堟潵婧愶細06_dynamic_alpha_hybrid_retrieval.pdf p5 para1锛塡n3. 浣跨敤鍥哄畾鍔犳潈鍙傛暟伪:R(q, d) = 伪 Sdense(q, d) + (1 - 伪) 鈻BM25(q, d) (5) 鍥哄畾鐨勎遍€氳繃瀵归獙璇佹暟鎹殑绂荤嚎璋冩暣纭畾銆?锛堟潵婧愶細06_dynamic_alpha_hybrid_retrieval.pdf p4 para1锛塡n濡傞渶鏍稿锛岃浠ヨ嫳鏂囧師鏂囪瘉鎹墖娈典负鍑嗐€?,
+      "answer_note": "",
+      "rerank_note": "",
+      "top_hits": [
+        {
+          "rank": 1,
+          "score": 1.0,
+          "vector_score": 0.5918724536895752,
+          "rerank_score": 3.977853536605835,
+          "source_name": "06_dynamic_alpha_hybrid_retrieval.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\06_dynamic_alpha_hybrid_retrieval.pdf",
+          "page": 8,
+          "paragraph": 1,
+          "text": ".6% improvement for DRCD over fixed hybrid weighting. These findings confirm that our dynamic alpha tuning approach is particularly valuable for complex queries where different retrieval methods exhibit varying effectiveness, precisely the scenarios where intelligent weighting is most needed. 8"
+        },
+        {
+          "rank": 2,
+          "score": 0.5964671525621073,
+          "vector_score": 0.5767776966094971,
+          "rerank_score": -5.266148090362549,
+          "source_name": "06_dynamic_alpha_hybrid_retrieval.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\06_dynamic_alpha_hybrid_retrieval.pdf",
+          "page": 5,
+          "paragraph": 1,
+          "text": ". 鈥?Proportional weighting when both methods return partially relevant results. For stability and implementation consistency, the final 伪(q) value is rounded to one decimal place before being applied in the hybrid scoring function. 4"
+        },
+        {
+          "rank": 3,
+          "score": 0.39630474186400494,
+          "vector_score": 0.5209110975265503,
+          "rerank_score": 1.5086491107940674,
+          "source_name": "06_dynamic_alpha_hybrid_retrieval.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\06_dynamic_alpha_hybrid_retrieval.pdf",
+          "page": 4,
+          "paragraph": 1,
+          "text": ". Hybrid systems typically combine these normalized scores using a fixed weighting parameter 伪: R(q, d) = 伪 路 藴Sdense(q, d) + (1 鈭?伪) 路 藴SBM25(q, d) (5) This fixed 伪 is determined via offline tuning on validation data and then applied uniformly to all queries. However, such a static strategy fails to account for the varying nature of user queries, limiting retrieval effectiveness across diverse scenarios"
+        },
+        {
+          "rank": 4,
+          "score": 0.24158136074998524,
+          "vector_score": 0.5168704390525818,
+          "rerank_score": -2.445923328399658,
+          "source_name": "18_rag_in_production_with_haystack_technical_guide_oreilly.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\18_rag_in_production_with_haystack_technical_guide_oreilly.pdf",
+          "page": 48,
+          "paragraph": 1,
+          "text": ". Hybrid Search Hybrid search combines the strengths of different search methods to improve the relevance and accuracy of retrieved information. Hybrid search is a common choice if your recall is low (you are missing relevant documents). It typically integrates vector embed鈥?dings search with keyword-based search to achieve better results"
+        },
+        {
+          "rank": 5,
+          "score": 0.17826962122355222,
+          "vector_score": 0.505141019821167,
+          "rerank_score": -1.6981323957443237,
+          "source_name": "06_dynamic_alpha_hybrid_retrieval.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\06_dynamic_alpha_hybrid_retrieval.pdf",
+          "page": 5,
+          "paragraph": 1,
+          "text": ". This decoupled assessment ensures that the relative retrieval effectiveness is directly captured and can inform downstream weighting. 4.2 Dynamic Alpha Calculation Using the LLM-assigned scores, we compute the dynamic weighting coefficient伪(q) through a case-aware formulation that ensures robust behavior across various retrieval outcomes: 伪(q) = 铮?铮达４铮达２ 铮达４铮达３ 0.5, if Sv(q) = 0 and Sb(q) = 0, 1.0, if Sv(q) = 5 and Sb(q) 谈= 5, 0.0, if Sb(q) = 5 and Sv(q) 谈= 5, Sv(q) Sv(q)+Sb(q) otherwise"
+        }
+      ]
+    },
+    {
+      "question_id": "Q07",
+      "intent": "reranking_role",
+      "question_zh": "涓ら樁娈垫绱笌 reranking 鍦?RAG 鏋舵瀯涓殑浣滅敤鏄粈涔堬紵",
+      "query_for_retrieval": "What is the role of the two-stage retrieval with reranking in the RAG architecture?",
+      "query_translation_note": "zh_query_translated_to_en",
+      "retrieval_stage": "two_stage_blend",
+      "candidate_top_k": 8,
+      "expected_sources": [
+        "02_rag_for_aigc_survey.pdf",
+        "06_dynamic_alpha_hybrid_retrieval.pdf"
+      ],
+      "rank_first_expected": 3,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "chinese_answer": "閽堝闂鈥滀袱闃舵妫€绱笌 reranking 鍦?RAG 鏋舵瀯涓殑浣滅敤鏄粈涔堬紵鈥濓紝鍩轰簬妫€绱㈣瘉鎹彲寰楀埌浠ヤ笅瑕佺偣锛歕n1. 杩欎簺涓嶅悓鐨勫仛娉曞睍绀轰簡鍔犲己RAG妫€绱㈢殑鍒涙柊鎴樼暐,鐩殑鏄彁楂樼ず鑼冩€т笟缁╁拰鏁堝姏銆?锛堟潵婧愶細01_rag_for_llms_survey.pdf p17 para1锛塡n2. 浣滀负涓€涓寘鎷粠LLM鍜屾绱㈠煙鐨勮澶氳绱犵殑澶嶆潅鍜屽箍娉涚殑绯荤粺,浠庡畯瑙傝搴︽潵璇?RAG鍙ぇ鑷村垎涓轰袱涓富瑕侀儴鍒?妫€绱.銆?锛堟潵婧愶細16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf p1 para1锛塡n3. 杩欎簺琛￠噺鏍囧噯涓嶄粎鑳藉弽鏄犳绱㈢郴缁熺殑绮剧‘搴﹀拰鍥炴函搴?鑰屼笖杩樿兘璇存槑妫€绱㈠埌鐨勬枃浠剁殑澶氭牱鎬у拰鐩稿叧鎬?绗﹀悎R.涓俊鎭渶姹傜殑澶嶆潅鎬у拰鍔ㄦ€佹€с€?锛堟潵婧愶細14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf p9 para1锛塡n濡傞渶鏍稿锛岃浠ヨ嫳鏂囧師鏂囪瘉鎹墖娈典负鍑嗐€?,
+      "answer_note": "",
+      "rerank_note": "",
+      "top_hits": [
+        {
+          "rank": 1,
+          "score": 0.864112913787165,
+          "vector_score": 0.7115224599838257,
+          "rerank_score": 0.9894858598709106,
+          "source_name": "01_rag_for_llms_survey.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\01_rag_for_llms_survey.pdf",
+          "page": 17,
+          "paragraph": 1,
+          "text": ". These diverse approaches showcase innovative strategies in RAG retrieval enhancement, aiming to elevate model perfor- mance and effectiveness. 6.3 Augmentation Process Most RAG research typically only performs a single retrieval and generation process. However, single retrievals may con- tain redundant information, leading to a 鈥漧ost in the mid- dle鈥?phenomenon[Liu et al., 2023]"
+        },
+        {
+          "rank": 2,
+          "score": 0.7063118317415624,
+          "vector_score": 0.6904914379119873,
+          "rerank_score": 3.958129405975342,
+          "source_name": "16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf",
+          "page": 1,
+          "paragraph": 1,
+          "text": ". As a sophisticated and expansive system that encompasses numerous elements from both the LLM and retrieval domains, RAG can be approximately segmented into two principal sec- tions from a macroscopic viewpoint: retrieval and genera- tion. The retrieval section typically entails diverse operations including preprocessing, dense or sparse retrieval, rerank- ing and pruning, etc [5, 6]"
+        },
+        {
+          "rank": 3,
+          "score": 0.48294718617550003,
+          "vector_score": 0.6750714778900146,
+          "rerank_score": 3.7826530933380127,
+          "source_name": "02_rag_for_aigc_survey.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\02_rag_for_aigc_survey.pdf",
+          "page": 7,
+          "paragraph": 1,
+          "text": ". Li et al. [158] integrate a reranking module into their end-to-end RAG system, enhancing the retrieval quality and factual accuracy of LLMs. Retrieval Transformation: Retrieval Transformation involves rephrasing retrieved content to better activate the generator鈥檚 potential, resulting in improved output"
+        },
+        {
+          "rank": 4,
+          "score": 0.4011965309111897,
+          "vector_score": 0.6868369579315186,
+          "rerank_score": -1.5926525592803955,
+          "source_name": "14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+          "page": 9,
+          "paragraph": 1,
+          "text": ". While the [17] also emphasizes that this ranking-based evaluation methodology is not unsuitable for the RAG system, and should have more RAG-specific retrieval evaluation metrics. These metrics not only capture the precision and recall of retrieval systems but also ac- count for the diversity and relevance of retrieved documents, aligning with the complex and dynamic nature of information needs in RAG systems"
+        },
+        {
+          "rank": 5,
+          "score": 0.34018025900384735,
+          "vector_score": 0.6839460730552673,
+          "rerank_score": -2.043703079223633,
+          "source_name": "03_rag_text_generation_survey.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\03_rag_text_generation_survey.pdf",
+          "page": 1,
+          "paragraph": 1,
+          "text": ". As RAG grows in complexity and012 incorporates multiple concepts that can013 influence its performance, this paper organizes014 the RAG paradigm into four categories:015 pre-retrieval, retrieval, post-retrieval, and016 generation, offering a detailed perspective017 from the retrieval viewpoint. It outlines018 RAG鈥檚 evolution and discusses the field鈥檚019 progression through the analysis of significant020 studies"
+        }
+      ]
+    },
+    {
+      "question_id": "Q08",
+      "intent": "structured_knowledge_integration",
+      "question_zh": "鐭ヨ瘑鍥捐氨鎴栫粨鏋勫寲鐭ヨ瘑濡備綍涓?RAG 缁撳悎浠ユ彁鍗囩瓟妗堝彲闈犳€э紵",
+      "query_for_retrieval": "How does knowledge mapping or structured knowledge combine with RAG to enhance the reliability of the answer?",
+      "query_translation_note": "zh_query_translated_to_en",
+      "retrieval_stage": "two_stage_blend",
+      "candidate_top_k": 8,
+      "expected_sources": [
+        "01_rag_for_llms_survey.pdf",
+        "02_rag_for_aigc_survey.pdf"
+      ],
+      "rank_first_expected": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "chinese_answer": "閽堝闂鈥滅煡璇嗗浘璋辨垨缁撴瀯鍖栫煡璇嗗浣曚笌 RAG 缁撳悎浠ユ彁鍗囩瓟妗堝彲闈犳€э紵鈥濓紝鍩轰簬妫€绱㈣瘉鎹彲寰楀埌浠ヤ笅瑕佺偣锛歕n1. 浜嬪疄璇佹槑,RAG澶уぇ鎻愰珮浜嗗洖绛旂殑鍑嗙‘鎬?鍑忓皯浜嗘ā鍨嬪够瑙?鐗瑰埆鏄煡璇嗗瘑闆嗗瀷浠诲姟銆?锛堟潵婧愶細01_rag_for_llms_survey.pdf p1 para1锛塡n2. RAG妯″瀷涓嶄粎鎻愰珮浜嗕笅娓稿簲鐢ㄤ腑淇℃伅鐨勫噯纭€у拰鐩稿叧鎬?鑰屼笖澧炲姞浜嗙瓟澶嶇殑澶氭牱鎬у拰娣卞害銆?锛堟潵婧愶細01_rag_for_llms_survey.pdf p21 para1锛塡n3. MIRGE(Xiong绛変汉,2024骞?浠ュ尰瀛﹂鍩熶笉鍚岀殑RAG瑙ｅ喅鏂规涓哄熀鍑?骞朵粠澶氱淮瑙掑害鎵╁ぇ姣忎釜缁勬垚閮ㄥ垎瀵规€讳綋鍥炵瓟璐ㄩ噺鐨勫奖鍝嶃€?锛堟潵婧愶細10_ekrag_benchmark_rag_for_enterprise_knowledge_qa_knowledgenlp2025.pdf p2 para1锛塡n濡傞渶鏍稿锛岃浠ヨ嫳鏂囧師鏂囪瘉鎹墖娈典负鍑嗐€?,
+      "answer_note": "",
+      "rerank_note": "",
+      "top_hits": [
+        {
+          "rank": 1,
+          "score": 1.0,
+          "vector_score": 0.6694918274879456,
+          "rerank_score": 3.953695297241211,
+          "source_name": "01_rag_for_llms_survey.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\01_rag_for_llms_survey.pdf",
+          "page": 1,
+          "paragraph": 1,
+          "text": ". RAG has been demonstrated to significantly enhance answer accuracy, reduce model hallucination, particularly for knowledge- intensive tasks. By citing sources, users can verify the accuracy of answers and increase trust in model outputs. It also facilitates knowledge updates and the introduction of domain-specific knowl- edge"
+        },
+        {
+          "rank": 2,
+          "score": 0.773108574157322,
+          "vector_score": 0.6610398292541504,
+          "rerank_score": 0.7588094472885132,
+          "source_name": "01_rag_for_llms_survey.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\01_rag_for_llms_survey.pdf",
+          "page": 21,
+          "paragraph": 1,
+          "text": ". RAG models not only improve the accuracy and relevance of information in downstream applications but also increase the diversity and depth of responses. Given the success of RAG, exploring the model鈥檚 adapt- ability and universality in multi-domain applications will be part of future work. This includes its use in professional do- main knowledge question-answering, such as in medicine, law, and education"
+        },
+        {
+          "rank": 3,
+          "score": 0.6748494596154176,
+          "vector_score": 0.6626189947128296,
+          "rerank_score": -1.9193453788757324,
+          "source_name": "10_ekrag_benchmark_rag_for_enterprise_knowledge_qa_knowledgenlp2025.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\10_ekrag_benchmark_rag_for_enterprise_knowledge_qa_knowledgenlp2025.pdf",
+          "page": 2,
+          "paragraph": 1,
+          "text": ". MIRAGE (Xiong et al., 2024) benchmarks different RAG solutions in the field of medicine and ablates the influence of each component on the overall answer quality from a multi-dimensional perspective. CRAG (Yang et al., 2024) proposes a comprehensive RAG benchmark consisting of questions across five domains and eight categories. 3 Enterprise-Knowledge RAG Dataset 3.1 Overview The Enterprise-Knowledge RAG (EKRAG) dataset (v"
+        },
+        {
+          "rank": 4,
+          "score": 0.4634655268837287,
+          "vector_score": 0.6287834048271179,
+          "rerank_score": 1.518613338470459,
+          "source_name": "01_rag_for_llms_survey.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\01_rag_for_llms_survey.pdf",
+          "page": 3,
+          "paragraph": 1,
+          "text": ". The RAG method allows developers to avoid the need for retraining the entire large model for each specific task. In- stead, they can attach a knowledge base, providing additional information input to the model and improving the accuracy of its responses. RAG methods are particularly well-suited for knowledge-intensive tasks. In summary, the RAG system consists of two key stages: 1"
+        },
+        {
+          "rank": 5,
+          "score": 0.37056937292810943,
+          "vector_score": 0.6384457349777222,
+          "rerank_score": -3.031843900680542,
+          "source_name": "10_ekrag_benchmark_rag_for_enterprise_knowledge_qa_knowledgenlp2025.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\10_ekrag_benchmark_rag_for_enterprise_knowledge_qa_knowledgenlp2025.pdf",
+          "page": 1,
+          "paragraph": 1,
+          "text": "., 2023; Chen et al., 2024b; Gao et al., 2023; Es et al., 2023; Xiong et al., 2024) have evaluated RAG systems in general domains, assessing both answer correctness and alignment with retrieved context, the evaluation of RAG in enterprise knowl- edge applications remains largely unexplored"
+        }
+      ]
+    },
+    {
+      "question_id": "Q09",
+      "intent": "evaluation_metrics",
+      "question_zh": "璇勪及涓€涓?RAG 绯荤粺鏃讹紝搴旇鍏虫敞鍝簺妫€绱笌鍥炵瓟灞傞潰鐨勬寚鏍囷紵",
+      "query_for_retrieval": "What are the indicators at the search and response level that should be taken into account when assessing a RAG system?",
+      "query_translation_note": "zh_query_translated_to_en",
+      "retrieval_stage": "two_stage_blend",
+      "candidate_top_k": 8,
+      "expected_sources": [
+        "02_rag_for_aigc_survey.pdf",
+        "03_rag_text_generation_survey.pdf",
+        "05_rag_hallucination_aware_tuning.pdf",
+        "12_ragas_automated_evaluation_of_rag_arxiv2309.15217v2.pdf",
+        "13_ares_automated_evaluation_framework_for_rag_arxiv2311.09476v2.pdf",
+        "14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+        "16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf"
+      ],
+      "rank_first_expected": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "chinese_answer": "閽堝闂鈥滆瘎浼颁竴涓?RAG 绯荤粺鏃讹紝搴旇鍏虫敞鍝簺妫€绱笌鍥炵瓟灞傞潰鐨勬寚鏍囷紵鈥濓紝鍩轰簬妫€绱㈣瘉鎹彲寰楀埌浠ヤ笅瑕佺偣锛歕n1. 鏁版嵁琛ㄦ槑,浠庡箍娉涜鐩栨绱㈠拰鐢熸垚杩囩▼鍙互鐪嬪嚭,瀵筊AG绯荤粺鐨勫唴閮ㄧ爺绌跺拰璇勪环鏄櫘閬嶅叧娉ㄧ殑閲嶇偣銆?锛堟潵婧愶細16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf p12 para1锛塡n2. 鎬荤殑鏉ヨ,瀹冩棬鍦ㄤ负璇勪及RAG绯荤粺鍦ㄥ悇涓柟闈㈢殑鏈夋晥鎬ф彁渚涗竴涓郴缁熺殑鏂规硶,鍦ㄢ€滃彲璐典骇鍑衡€?EOs)鍜?.....涔嬮棿寮€濮嬫椂娑电洊鎵€鏈夊彲鑳界殑瀵瑰瓙銆?锛堟潵婧愶細14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf p4 para1锛塡n3. 涓轰簡璇勪环鍐呴儴RAG鐨勪笟缁?鎴戜滑鍒嗚ВRAG绯荤粺鐨勫唴閮ㄧ粍鎴愰儴鍒?纭畾璇勪及鐩爣,鏀堕泦涓€绯诲垪浠庝紶缁熷埌鍒涙柊鐨勬柟娉曞拰琛￠噺鏍囧噯銆?锛堟潵婧愶細16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf p13 para1锛塡n濡傞渶鏍稿锛岃浠ヨ嫳鏂囧師鏂囪瘉鎹墖娈典负鍑嗐€?,
+      "answer_note": "",
+      "rerank_note": "",
+      "top_hits": [
+        {
+          "rank": 1,
+          "score": 0.7051868627400744,
+          "vector_score": 0.7056516408920288,
+          "rerank_score": 0.7729090452194214,
+          "source_name": "16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf",
+          "page": 12,
+          "paragraph": 1,
+          "text": ". The data suggests a prevailing focus on internal research and evaluation of RAG systems, as indicated by the extensive coverage of the retrieval and generation processes. In contrast, external evaluations, particularly those related to safety, have garnered less attention. Metric Preference . Word frequency counts were con- ducted for the assessment metrics mentioned in the papers, with the wordcloud displayed in Figure 4"
+        },
+        {
+          "rank": 2,
+          "score": 0.7,
+          "vector_score": 0.7281865477561951,
+          "rerank_score": -3.1306371688842773,
+          "source_name": "16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf",
+          "page": 2,
+          "paragraph": 1,
+          "text": "2 Front. Comput. Sci., 2025, 0(0): 1鈥?8 atic evaluation paradigm an ongoing research frontier. In re- sponse to this, we conducted this survey on RAG Evaluation to gather methods for multi-scale assessment of RAG in re- cent years"
+        },
+        {
+          "rank": 3,
+          "score": 0.6926493530970455,
+          "vector_score": 0.7109619379043579,
+          "rerank_score": -0.294184148311615,
+          "source_name": "14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+          "page": 4,
+          "paragraph": 1,
+          "text": ". Overall, it is designed to provide a systematic method- ology for assessing the effectiveness of RAG systems across various aspects by covering all possible pairs at the beginning between the 鈥淓valuable Outputs鈥?(EOs) and 鈥淕round Truths鈥?(GTs). In the following section, we will explain thoroughlyAueporaand utilize it for introducing and comparing the RAG benchmarks."
+        },
+        {
+          "rank": 4,
+          "score": 0.422086632984275,
+          "vector_score": 0.6993048191070557,
+          "rerank_score": -1.8303382396697998,
+          "source_name": "16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf",
+          "page": 13,
+          "paragraph": 1,
+          "text": ". 7 Conclusion In this paper, we have presented the first comprehensive sur- vey of RAG evaluation methodologies in the LLM era. Our systematic analysis reveals several important insights for re- searchers and practitioners working with these increasingly prevalent systems. For the evaluation of internal RAG per- formance, we dissect the internal components of RAG sys- tems, define the assessment objectives, and gather a range of methods and metrics from traditional to innovative"
+        },
+        {
+          "rank": 5,
+          "score": 0.4004078397192589,
+          "vector_score": 0.7039068341255188,
+          "rerank_score": -2.8958072662353516,
+          "source_name": "14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+          "page": 3,
+          "paragraph": 1,
+          "text": ". To clarify the elements further, we try to address the current gaps in the area, which differs from the prior RAG surveys [74,16,24] that predominantly collected specific RAG methods or data. We have compiled 12 distinct evaluation frameworks, encompassing a range of aspects of the RAG system"
+        }
+      ]
+    },
+    {
+      "question_id": "Q10",
+      "intent": "production_design",
+      "question_zh": "濡傛灉鍋氫紒涓氱骇 RAG 钀藉湴锛屼粠鏁版嵁銆佹绱€佺敓鎴愬埌闃插够瑙夋満鍒跺簲濡備綍璁捐娴佺▼锛?,
+      "query_for_retrieval": "If an enterprise-level RAG is to land, how should the process be designed from data, retrieval, generation to anti-phantom mechanisms?",
+      "query_translation_note": "zh_query_translated_to_en",
+      "retrieval_stage": "two_stage_blend",
+      "candidate_top_k": 8,
+      "expected_sources": [
+        "01_rag_for_llms_survey.pdf",
+        "02_rag_for_aigc_survey.pdf",
+        "05_rag_hallucination_aware_tuning.pdf",
+        "06_dynamic_alpha_hybrid_retrieval.pdf"
+      ],
+      "rank_first_expected": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "chinese_answer": "閽堝闂鈥滃鏋滃仛浼佷笟绾?RAG 钀藉湴锛屼粠鏁版嵁銆佹绱€佺敓鎴愬埌闃插够瑙夋満鍒跺簲濡備綍璁捐娴佺▼锛熲€濓紝鍩轰簬妫€绱㈣瘉鎹彲寰楀埌浠ヤ笅瑕佺偣锛歕n1. 杩欎竴闂鍦ㄤ互RAG涓哄熀纭€鐨勫簲鐢ㄤ腑鐗瑰埆閲嶈,杩欎簺搴旂敤澶勭悊瀹炴椂鏁版嵁,鍙兘浼氬鐜板疄涓栫晫浜х敓閲嶅ぇ褰卞搷銆?锛堟潵婧愶細05_rag_hallucination_aware_tuning.pdf p1 para1锛塡n2. 姝ゅ,RAG绯荤粺鍖呭惈鐩镐簰鍏宠仈鐨勪笂娓稿拰涓嬫父瑕佺礌,濡傛枃浠跺潡鍧椼€佸祵鍏ョ敓鎴愪互鍙婄‘淇濆畨鍏ㄥ拰淇¤獕鐨勬満鍒禰9]銆?锛堟潵婧愶細16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf p1 para1锛塡n3. 鐒惰€?鍦ㄥ伐绋嬪疄璺垫柟闈?闂鍖呮嫭:濡備綍鎻愰珮澶ц妯＄煡璇嗗熀纭€鎯呮櫙涓殑妫€绱㈡晥鐜囧拰鏂囦欢鍥炴敹鐜?浠ュ強濡備綍纭繚浼佷笟鏁版嵁瀹夊叏,渚嬪闃叉LLMs F.銆?锛堟潵婧愶細01_rag_for_llms_survey.pdf p20 para1锛塡n濡傞渶鏍稿锛岃浠ヨ嫳鏂囧師鏂囪瘉鎹墖娈典负鍑嗐€?,
+      "answer_note": "",
+      "rerank_note": "",
+      "top_hits": [
+        {
+          "rank": 1,
+          "score": 0.8116594410696778,
+          "vector_score": 0.6134076118469238,
+          "rerank_score": -5.649514675140381,
+          "source_name": "05_rag_hallucination_aware_tuning.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\05_rag_hallucination_aware_tuning.pdf",
+          "page": 1,
+          "paragraph": 1,
+          "text": "., 2021) but has also shown effectiveness in mitigating halluci- nations (Shuster et al., 2021). However, the per- sistence of hallucination still restricts the advance- ment of RAG systems (Saad-Falcon et al., 2024). This issue is especially significant in RAG-based applications that process real-time data and may have substantial real-world impacts. Notably, there have already been attempts to implement RAG tech- nology in critical sectors, including finance (Zhang et al"
+        },
+        {
+          "rank": 2,
+          "score": 0.43923885963375814,
+          "vector_score": 0.5631951093673706,
+          "rerank_score": -2.288389205932617,
+          "source_name": "16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf",
+          "page": 1,
+          "paragraph": 1,
+          "text": ". The generation section com- prises components such as retrieval planning, the integration of multi-source knowledge, and logical reasoning [7, 8]. Ad- ditionally, RAG systems incorporate interconnected upstream and downstream elements such as document chunking, em- bedding generation, and mechanisms for ensuring security and credibility [9]. The overall performance of RAG systems depends not only on each individual component but also on their interactions and integrated functionality"
+        },
+        {
+          "rank": 3,
+          "score": 0.3584472065181244,
+          "vector_score": 0.5477011799812317,
+          "rerank_score": -0.27800068259239197,
+          "source_name": "01_rag_for_llms_survey.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\01_rag_for_llms_survey.pdf",
+          "page": 17,
+          "paragraph": 1,
+          "text": ". These diverse approaches showcase innovative strategies in RAG retrieval enhancement, aiming to elevate model perfor- mance and effectiveness. 6.3 Augmentation Process Most RAG research typically only performs a single retrieval and generation process. However, single retrievals may con- tain redundant information, leading to a 鈥漧ost in the mid- dle鈥?phenomenon[Liu et al., 2023]"
+        },
+        {
+          "rank": 4,
+          "score": 0.3466337924949271,
+          "vector_score": 0.5576773881912231,
+          "rerank_score": -3.3929898738861084,
+          "source_name": "01_rag_for_llms_survey.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\01_rag_for_llms_survey.pdf",
+          "page": 20,
+          "paragraph": 1,
+          "text": ". However, in engineering practice, questions like how to improve retrieval efficiency and document re- call rate in large-scale knowledge base scenarios, and how to ensure enterprise data security, such as preventing LLMs from being induced to disclose the source, metadata, or other information of documents, are crucial issues that need resolution[Alon et al., 2022]. Horizontal expansion of RAG Research on RAG has rapidly expanded in the horizontal field"
+        },
+        {
+          "rank": 5,
+          "score": 0.31941121339458306,
+          "vector_score": 0.5666419267654419,
+          "rerank_score": -6.6657328605651855,
+          "source_name": "18_rag_in_production_with_haystack_technical_guide_oreilly.pdf",
+          "source_file": "E:\\project-weekly\\rag_project\\docs\\source_docs\\18_rag_in_production_with_haystack_technical_guide_oreilly.pdf",
+          "page": 131,
+          "paragraph": 1,
+          "text": "critically evaluate their performance, understand their limitations, and continuously seek ways to improve and expand upon them. By doing so, we can ensure that RAG systems remain at the forefront of AI technology, providing increasingly sophisticated and valuable tools for a wide range of applications across various industries and domains. Summary 123"
+        }
+      ]
+    }
+  ]
+}
+

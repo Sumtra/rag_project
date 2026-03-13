@@ -1,0 +1,348 @@
+﻿{
+  "summary": {
+    "generated_at": "2026-03-13T16:41:40",
+    "source_eval_file": "E:\\project-weekly\\rag_project\\experiments\\evaluation\\rag_eval_results.json",
+    "question_count": 10,
+    "retrieval_hit_at_1": 0.8,
+    "retrieval_hit_at_3": 1.0,
+    "retrieval_hit_at_5": 1.0,
+    "retrieval_mrr_at_5": 0.8833333333333332,
+    "avg_answer_chars": 431.2,
+    "avg_claim_lines_per_answer": 3.0,
+    "avg_citations_per_answer": 3.0,
+    "uncited_claim_line_ratio": 0.0,
+    "noisy_line_ratio": 0.0,
+    "low_support_line_ratio": 0.5,
+    "anchor_token_match_ratio": 0.6,
+    "answer_with_uncited_claim_ratio": 0.0,
+    "answer_with_noisy_line_ratio": 0.0,
+    "answer_with_low_support_ratio": 0.5,
+    "answer_with_source_mismatch_ratio": 0.0,
+    "clean_answer_ratio": 1.0,
+    "faithful_proxy_answer_ratio": 0.5
+  },
+  "results": [
+    {
+      "question_id": "Q01",
+      "intent": "definition_and_value",
+      "answer_chars": 366,
+      "claim_line_count": 3,
+      "cited_line_count": 3,
+      "uncited_line_count": 0,
+      "citation_count": 3,
+      "source_mismatch_line_count": 0,
+      "noisy_line_count": 0,
+      "anchor_line_count": 1,
+      "low_support_line_count": 1,
+      "anchor_token_count": 3,
+      "matched_anchor_token_count": 1,
+      "anchor_token_match_ratio": 0.3333333333333333,
+      "has_uncited_claim": false,
+      "has_source_mismatch": false,
+      "has_noisy_line": false,
+      "has_low_support_line": true,
+      "is_clean_answer": true,
+      "is_faithful_proxy_answer": false,
+      "top_sources": [
+        "02_rag_for_aigc_survey.pdf",
+        "03_rag_text_generation_survey.pdf",
+        "05_rag_hallucination_aware_tuning.pdf",
+        "12_ragas_automated_evaluation_of_rag_arxiv2309.15217v2.pdf"
+      ],
+      "citation_sources": [
+        "03_rag_text_generation_survey.pdf",
+        "05_rag_hallucination_aware_tuning.pdf",
+        "02_rag_for_aigc_survey.pdf"
+      ]
+    },
+    {
+      "question_id": "Q02",
+      "intent": "historical_evolution",
+      "answer_chars": 422,
+      "claim_line_count": 3,
+      "cited_line_count": 3,
+      "uncited_line_count": 0,
+      "citation_count": 3,
+      "source_mismatch_line_count": 0,
+      "noisy_line_count": 0,
+      "anchor_line_count": 2,
+      "low_support_line_count": 1,
+      "anchor_token_count": 7,
+      "matched_anchor_token_count": 5,
+      "anchor_token_match_ratio": 0.7142857142857143,
+      "has_uncited_claim": false,
+      "has_source_mismatch": false,
+      "has_noisy_line": false,
+      "has_low_support_line": true,
+      "is_clean_answer": true,
+      "is_faithful_proxy_answer": false,
+      "top_sources": [
+        "01_rag_for_llms_survey.pdf",
+        "02_rag_for_aigc_survey.pdf",
+        "03_rag_text_generation_survey.pdf",
+        "14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+        "16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf"
+      ],
+      "citation_sources": [
+        "16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf",
+        "02_rag_for_aigc_survey.pdf",
+        "03_rag_text_generation_survey.pdf"
+      ]
+    },
+    {
+      "question_id": "Q03",
+      "intent": "dpr_core_method",
+      "answer_chars": 440,
+      "claim_line_count": 3,
+      "cited_line_count": 3,
+      "uncited_line_count": 0,
+      "citation_count": 3,
+      "source_mismatch_line_count": 0,
+      "noisy_line_count": 0,
+      "anchor_line_count": 1,
+      "low_support_line_count": 0,
+      "anchor_token_count": 1,
+      "matched_anchor_token_count": 1,
+      "anchor_token_match_ratio": 1.0,
+      "has_uncited_claim": false,
+      "has_source_mismatch": false,
+      "has_noisy_line": false,
+      "has_low_support_line": false,
+      "is_clean_answer": true,
+      "is_faithful_proxy_answer": true,
+      "top_sources": [
+        "04_dense_passage_retrieval_emnlp2020.pdf"
+      ],
+      "citation_sources": [
+        "04_dense_passage_retrieval_emnlp2020.pdf",
+        "04_dense_passage_retrieval_emnlp2020.pdf",
+        "04_dense_passage_retrieval_emnlp2020.pdf"
+      ]
+    },
+    {
+      "question_id": "Q04",
+      "intent": "dpr_tradeoff",
+      "answer_chars": 455,
+      "claim_line_count": 3,
+      "cited_line_count": 3,
+      "uncited_line_count": 0,
+      "citation_count": 3,
+      "source_mismatch_line_count": 0,
+      "noisy_line_count": 0,
+      "anchor_line_count": 1,
+      "low_support_line_count": 1,
+      "anchor_token_count": 4,
+      "matched_anchor_token_count": 1,
+      "anchor_token_match_ratio": 0.25,
+      "has_uncited_claim": false,
+      "has_source_mismatch": false,
+      "has_noisy_line": false,
+      "has_low_support_line": true,
+      "is_clean_answer": true,
+      "is_faithful_proxy_answer": false,
+      "top_sources": [
+        "01_rag_for_llms_survey.pdf",
+        "04_dense_passage_retrieval_emnlp2020.pdf"
+      ],
+      "citation_sources": [
+        "04_dense_passage_retrieval_emnlp2020.pdf",
+        "04_dense_passage_retrieval_emnlp2020.pdf",
+        "01_rag_for_llms_survey.pdf"
+      ]
+    },
+    {
+      "question_id": "Q05",
+      "intent": "hallucination_aware_pipeline",
+      "answer_chars": 432,
+      "claim_line_count": 3,
+      "cited_line_count": 3,
+      "uncited_line_count": 0,
+      "citation_count": 3,
+      "source_mismatch_line_count": 0,
+      "noisy_line_count": 0,
+      "anchor_line_count": 1,
+      "low_support_line_count": 1,
+      "anchor_token_count": 1,
+      "matched_anchor_token_count": 0,
+      "anchor_token_match_ratio": 0.0,
+      "has_uncited_claim": false,
+      "has_source_mismatch": false,
+      "has_noisy_line": false,
+      "has_low_support_line": true,
+      "is_clean_answer": true,
+      "is_faithful_proxy_answer": false,
+      "top_sources": [
+        "01_rag_for_llms_survey.pdf",
+        "05_rag_hallucination_aware_tuning.pdf",
+        "14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+        "16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf"
+      ],
+      "citation_sources": [
+        "05_rag_hallucination_aware_tuning.pdf",
+        "14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+        "14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf"
+      ]
+    },
+    {
+      "question_id": "Q06",
+      "intent": "hybrid_retrieval_dynamic_alpha",
+      "answer_chars": 426,
+      "claim_line_count": 3,
+      "cited_line_count": 3,
+      "uncited_line_count": 0,
+      "citation_count": 3,
+      "source_mismatch_line_count": 0,
+      "noisy_line_count": 0,
+      "anchor_line_count": 1,
+      "low_support_line_count": 0,
+      "anchor_token_count": 5,
+      "matched_anchor_token_count": 4,
+      "anchor_token_match_ratio": 0.8,
+      "has_uncited_claim": false,
+      "has_source_mismatch": false,
+      "has_noisy_line": false,
+      "has_low_support_line": false,
+      "is_clean_answer": true,
+      "is_faithful_proxy_answer": true,
+      "top_sources": [
+        "06_dynamic_alpha_hybrid_retrieval.pdf",
+        "18_rag_in_production_with_haystack_technical_guide_oreilly.pdf"
+      ],
+      "citation_sources": [
+        "06_dynamic_alpha_hybrid_retrieval.pdf",
+        "06_dynamic_alpha_hybrid_retrieval.pdf",
+        "06_dynamic_alpha_hybrid_retrieval.pdf"
+      ]
+    },
+    {
+      "question_id": "Q07",
+      "intent": "reranking_role",
+      "answer_chars": 440,
+      "claim_line_count": 3,
+      "cited_line_count": 3,
+      "uncited_line_count": 0,
+      "citation_count": 3,
+      "source_mismatch_line_count": 0,
+      "noisy_line_count": 0,
+      "anchor_line_count": 0,
+      "low_support_line_count": 0,
+      "anchor_token_count": 0,
+      "matched_anchor_token_count": 0,
+      "anchor_token_match_ratio": 0.0,
+      "has_uncited_claim": false,
+      "has_source_mismatch": false,
+      "has_noisy_line": false,
+      "has_low_support_line": false,
+      "is_clean_answer": true,
+      "is_faithful_proxy_answer": true,
+      "top_sources": [
+        "01_rag_for_llms_survey.pdf",
+        "02_rag_for_aigc_survey.pdf",
+        "03_rag_text_generation_survey.pdf",
+        "14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+        "16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf"
+      ],
+      "citation_sources": [
+        "01_rag_for_llms_survey.pdf",
+        "16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf",
+        "14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf"
+      ]
+    },
+    {
+      "question_id": "Q08",
+      "intent": "structured_knowledge_integration",
+      "answer_chars": 394,
+      "claim_line_count": 3,
+      "cited_line_count": 3,
+      "uncited_line_count": 0,
+      "citation_count": 3,
+      "source_mismatch_line_count": 0,
+      "noisy_line_count": 0,
+      "anchor_line_count": 1,
+      "low_support_line_count": 1,
+      "anchor_token_count": 2,
+      "matched_anchor_token_count": 1,
+      "anchor_token_match_ratio": 0.5,
+      "has_uncited_claim": false,
+      "has_source_mismatch": false,
+      "has_noisy_line": false,
+      "has_low_support_line": true,
+      "is_clean_answer": true,
+      "is_faithful_proxy_answer": false,
+      "top_sources": [
+        "01_rag_for_llms_survey.pdf",
+        "10_ekrag_benchmark_rag_for_enterprise_knowledge_qa_knowledgenlp2025.pdf"
+      ],
+      "citation_sources": [
+        "01_rag_for_llms_survey.pdf",
+        "01_rag_for_llms_survey.pdf",
+        "10_ekrag_benchmark_rag_for_enterprise_knowledge_qa_knowledgenlp2025.pdf"
+      ]
+    },
+    {
+      "question_id": "Q09",
+      "intent": "evaluation_metrics",
+      "answer_chars": 501,
+      "claim_line_count": 3,
+      "cited_line_count": 3,
+      "uncited_line_count": 0,
+      "citation_count": 3,
+      "source_mismatch_line_count": 0,
+      "noisy_line_count": 0,
+      "anchor_line_count": 1,
+      "low_support_line_count": 0,
+      "anchor_token_count": 1,
+      "matched_anchor_token_count": 1,
+      "anchor_token_match_ratio": 1.0,
+      "has_uncited_claim": false,
+      "has_source_mismatch": false,
+      "has_noisy_line": false,
+      "has_low_support_line": false,
+      "is_clean_answer": true,
+      "is_faithful_proxy_answer": true,
+      "top_sources": [
+        "14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+        "16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf"
+      ],
+      "citation_sources": [
+        "16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf",
+        "14_evaluation_of_rag_a_survey_arxiv2405.07437v2.pdf",
+        "16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf"
+      ]
+    },
+    {
+      "question_id": "Q10",
+      "intent": "production_design",
+      "answer_chars": 436,
+      "claim_line_count": 3,
+      "cited_line_count": 3,
+      "uncited_line_count": 0,
+      "citation_count": 3,
+      "source_mismatch_line_count": 0,
+      "noisy_line_count": 0,
+      "anchor_line_count": 1,
+      "low_support_line_count": 0,
+      "anchor_token_count": 1,
+      "matched_anchor_token_count": 1,
+      "anchor_token_match_ratio": 1.0,
+      "has_uncited_claim": false,
+      "has_source_mismatch": false,
+      "has_noisy_line": false,
+      "has_low_support_line": false,
+      "is_clean_answer": true,
+      "is_faithful_proxy_answer": true,
+      "top_sources": [
+        "01_rag_for_llms_survey.pdf",
+        "05_rag_hallucination_aware_tuning.pdf",
+        "16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf",
+        "18_rag_in_production_with_haystack_technical_guide_oreilly.pdf"
+      ],
+      "citation_sources": [
+        "05_rag_hallucination_aware_tuning.pdf",
+        "16_rag_evaluation_in_era_of_llms_comprehensive_survey_arxiv2504.14891v1.pdf",
+        "01_rag_for_llms_survey.pdf"
+      ]
+    }
+  ]
+}
+

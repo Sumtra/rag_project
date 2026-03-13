@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-03-09T12:07:37",
+  "python_executable": "E:\\anacf\\python.exe",
+  "python_version": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "module_checks": [
+    {
+      "module": "langchain",
+      "available": true,
+      "origin": "E:\\anacf\\Lib\\site-packages\\langchain\\__init__.py"
+    },
+    {
+      "module": "langchain_core",
+      "available": true,
+      "origin": "E:\\anacf\\Lib\\site-packages\\langchain_core\\__init__.py"
+    },
+    {
+      "module": "langchain_text_splitters",
+      "available": true,
+      "origin": "E:\\anacf\\Lib\\site-packages\\langchain_text_splitters\\__init__.py"
+    },
+    {
+      "module": "faiss",
+      "available": true,
+      "origin": "E:\\anacf\\Lib\\site-packages\\faiss\\__init__.py"
+    },
+    {
+      "module": "chromadb",
+      "available": true,
+      "origin": "E:\\anacf\\Lib\\site-packages\\chromadb\\__init__.py"
+    },
+    {
+      "module": "sentence_transformers",
+      "available": true,
+      "origin": "E:\\anacf\\Lib\\site-packages\\sentence_transformers\\__init__.py"
+    },
+    {
+      "module": "streamlit",
+      "available": true,
+      "origin": "E:\\anacf\\Lib\\site-packages\\streamlit\\__init__.py"
+    },
+    {
+      "module": "pypdf",
+      "available": true,
+      "origin": "E:\\anacf\\Lib\\site-packages\\pypdf\\__init__.py"
+    }
+  ],
+  "local_langchain": {
+    "source_path_exists": true,
+    "import_ok": true,
+    "error": ""
+  }
+}
